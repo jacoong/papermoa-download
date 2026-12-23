@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Papermoa 다운로드</title>
+<meta name="description" content="서류에 서명하고, 스캔하고, 정리하는 안드로이드 앱">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Papermoa 다운로드">
+<meta property="og:description" content="서류에 서명하고, 스캔하고, 정리하는 안드로이드 앱">
+<meta property="og:image" content="https://jacoong.github.io/papermoa-download/img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#FFF8EA;--card:#fff;--line:#EADFC9;--text:#33261A;--dim:#7A6A57;--mint:#08746A;--honey:#FFB930;--on:#33261A}
+@media(prefers-color-scheme:dark){:root{--bg:#1E1812;--card:#2A221A;--line:#4A3D2E;--text:#FFF4E0;--dim:#BBAA93;--mint:#4FD1C2;--honey:#FFC14A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:640px;margin:0 auto;padding:40px 20px 56px}
+.top{display:flex;align-items:center;gap:18px}
+.top img{width:88px;height:88px;border-radius:22px}
+h1{font-size:34px;line-height:1.2;margin:0}
+.top p{margin:4px 0 0;color:var(--dim)}
+.btn{display:block;margin:28px 0 10px;padding:18px;border-radius:999px;background:var(--honey);color:var(--on);font-size:20px;font-weight:700;text-align:center;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.meta{margin:0;color:var(--dim);font-size:15px;text-align:center}
+.note{display:none;margin:24px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.note a{color:var(--mint);font-weight:700}
+.shots{display:flex;gap:12px;overflow-x:auto;margin:36px -20px 0;padding:0 20px 8px;scroll-snap-type:x proximity;scroll-padding:20px}
+.shots img{flex:none;width:200px;height:auto;border-radius:20px;border:1px solid var(--line);scroll-snap-align:start}
+h2{font-size:22px;margin:40px 0 12px}
+ol,ul{margin:0;padding-left:1.4em}
+li{margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="img/icon.png" alt="">
+    <div><h1>Papermoa</h1><p>서명하고, 읽고, 정리하는 내 서류</p></div>
+  </div>
+
+  <a class="btn" id="dl" href="https://github.com/jacoong/papermoa-download/releases/download/v0.4.8/Papermoa-0.4.8.apk">앱 다운로드</a>
+  <p class="meta">버전 0.4.8 · 108MB · 안드로이드 10 이상</p>
+
+  <p class="note" id="inapp">카카오톡 같은 앱 안에서는 다운로드가 중간에 끊길 수 있어요. 위 버튼으로 브라우저를 연 다음 받아 주세요. 버튼이 안 되면 크롬 주소창에 <b>jacoong.github.io/papermoa-download</b>을 입력해 주세요.</p>
+  <p class="note" id="ios">아이폰에는 설치할 수 없어요. 안드로이드폰에서 이 주소를 열어 주세요.</p>
+
+  <div class="shots" tabindex="0" role="group" aria-label="앱 화면">
+    <img src="img/home_casual.jpg" width="540" height="1200" alt="홈 화면">
+    <img src="img/sign_casual.jpg" width="540" height="1200" alt="서명 화면">
+    <img src="img/home_serious.jpg" width="540" height="1200" alt="진지 모드 홈 화면">
+  </div>
+
+  <h2>설치 방법</h2>
+  <ol>
+    <li>위의 <b>앱 다운로드</b>를 누르고, <b>다운로드 완료</b> 알림이 뜬 다음에 파일을 열어요.</li>
+    <li>“출처를 알 수 없는 앱” 안내가 나오면 <b>설정</b>을 눌러 이 브라우저의 설치를 허용해요.</li>
+    <li>뒤로 돌아와 <b>설치</b>를 눌러요.</li>
+  </ol>
+  <p>플레이스토어에 올리기 전의 테스트 버전이라 설치할 때 경고가 나올 수 있어요. 삼성폰에서 설치가 막히면 설정의 “보안 위험 자동 차단”을 잠시 끄고, 설치한 뒤 다시 켜 주세요.</p>
+
+  <p>“앱 파일에 문제가 있습니다”라고 나오면 파일이 덜 받아진 거예요. 그 파일을 지우고 크롬에서 다시 받아 주세요.</p>
+
+  <h2>할 수 있는 일</h2>
+  <ul>
+    <li>서명을 한 번 만들어 두고 PDF, 한글, Word, Excel 문서에 넣기</li>
+    <li>종이 서류를 스캔하고 반듯하게 펴기</li>
+    <li>PDF 합치기, 용량 줄이기, 사진 속 글자 읽기</li>
+    <li>증명사진과 여권사진 만들기</li>
+  </ul>
+  <p>앱에 인터넷 권한이 없어서, 앱이 서류를 직접 인터넷으로 보내지 않아요.</p>
+</main>
+<script>
+var ua=navigator.userAgent,show=function(i){document.getElementById(i).style.display='block'};
+if(/iPhone|iPad|iPod/.test(ua))show('ios');
+else if(/Android/.test(ua)&&/KAKAOTALK|Instagram|FBAN|FBAV|Line\/|NAVER|; wv\)/i.test(ua)){
+  show('inapp');
+  var b=document.getElementById('dl'),u='https://'+location.host+location.pathname;
+  b.textContent='브라우저에서 열고 다운로드';
+  b.href=/KAKAOTALK/i.test(ua)?'kakaotalk://web/openExternal?url='+encodeURIComponent(u):'intent://'+location.host+location.pathname+'#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end';
+}
+</script>
+</body>
+</html>
